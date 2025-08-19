@@ -1,0 +1,86 @@
+# -------------------------
+# Node & Package-Manager
+# -------------------------
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# -------------------------
+# Build / Output / Caches
+# -------------------------
+dist/
+out/
+build/
+release/
+coverage/
+.nyc_output/
+.cache/
+.temp/
+.parcel-cache/
+.turbo/
+*.tsbuildinfo
+.eslintcache
+
+# -------------------------
+# Logs
+# -------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# -------------------------
+# Environment
+# -------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------
+# Electron / Packaging Artifacts
+# -------------------------
+*.asar
+*.dmp
+# gängige Installer/Bundle-Formate
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.snap
+
+# -------------------------
+# Native Addons (optional WASAPI etc.)
+# -------------------------
+**/build/
+**/Release/
+**/Debug/
+**/*.node
+**/*.obj
+**/*.pdb
+
+# -------------------------
+# OS-spezifisch
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+.idea/
+.vs/
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# -------------------------
+# Sonstiges
+# -------------------------
+*.swp
+*.swo
+*.tmp
+*.orig

@@ -1,0 +1,143 @@
+/* ========== AAO TOKENS (root) ========== */
+:root {
+  /* Farben – Primär, Sekundär & Accent */
+  --aao-primary: #ff69b4;
+  --aao-primary-hover: #ff85c1;
+  --aao-secondary: #8a2be2;
+  --aao-secondary-hover: #9b38d3;
+  --aao-accent: #ff1493;
+  --aao-accent-hover: #ff3370;
+
+  /* Text */
+  --aao-text: #333333;
+  --aao-text-accent: #cc3366;
+  --aao-text-inverse: #102312;
+
+  /* Neutral Scale (für BG, Border, Icons) */
+  --aao-neutral-50: #f3f5f7;
+  --aao-neutral-100: #e9eef3;
+  --aao-neutral-200: #d7dee6;
+  --aao-neutral-300: #c8d1db;
+  --aao-neutral-400: #a7b1bc;
+  --aao-neutral-500: #7d8791;
+  --aao-neutral-600: #4a5058;
+  --aao-neutral-700: #3b3f46;
+  --aao-neutral-800: #2b2f36;
+  --aao-neutral-900: #23262b;
+
+  /* Hintergründe/Flächen */
+  --aao-bg: #f8f0f8;
+  --aao-surface: #ffffff;
+  --aao-surface-2: var(--aao-neutral-900);
+
+  /* Borders & Outline */
+  --aao-border: 1px solid var(--aao-neutral-800);
+  --aao-outline: 1px solid var(--aao-primary);
+  --aao-outline-hover: 1px solid var(--aao-primary-hover);
+
+  /* Radii */
+  --aao-radius-xs: 4px;
+  --aao-radius-sm: 6px;
+  --aao-radius-md: 8px;
+
+  /* Spacing Scale */
+  --aao-space-xxs: 4px;
+  --aao-space-xs: 6px;
+  --aao-space-s: 8px;
+  --aao-space-m: 12px;
+  --aao-space-l: 16px;
+  --aao-space-xl: 24px;
+
+  /* Typografie */
+  --aao-font:
+    'Comic Sans MS', 'Chalkboard SE', cursive, ui-sans-serif, system-ui, -apple-system, 'Segoe UI',
+    Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+  --aao-text-xs: 0.75rem;
+  --aao-text-s: 0.875rem;
+  --aao-text-m: 1rem;
+  --aao-text-l: 1.25rem;
+
+  /* Schatten */
+  --aao-shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --aao-shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
+  --aao-shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.2);
+
+  /* Transition / Motion */
+  --aao-transition-fast: 120ms ease;
+  --aao-transition: 0.3s ease;
+
+  /* Sonstiges */
+  --aao-navbar-height: 100px;
+}
+
+/* Dark Theme Overrides (opt-in über data-theme="dark" am <html> oder <body>) */
+[data-theme='dark'] {
+  --aao-primary: #ff85c1;
+  --aao-primary-hover: #ff69b4;
+  --aao-secondary: #9b38d3;
+  --aao-secondary-hover: #8a2be2;
+  --aao-accent: #ff3370;
+  --aao-accent-hover: #ff1493;
+
+  --aao-text: #dddddd;
+  --aao-text-accent: #ff85c1;
+
+  --aao-neutral-600: #bbb;
+  --aao-neutral-700: #aaa;
+  --aao-neutral-800: #666;
+  --aao-neutral-900: #2f1a2f;
+
+  --aao-bg: #2f1a2f;
+  --aao-surface: #3a2b3a;
+  --aao-surface-2: #23262b;
+}
+
+/* Basis-Reset auf Body-Ebene (nur Tokens nutzen, keine Plugin-Styles) */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--aao-font);
+  background-color: var(--aao-bg);
+  color: var(--aao-text);
+  transition:
+    background-color var(--aao-transition),
+    color var(--aao-transition);
+}
+
+/* Keyframes (Animation Presets) */
+@keyframes aao-fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes aao-fadeInOut {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes aao-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes aao-spinReverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+@keyframes aao-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}

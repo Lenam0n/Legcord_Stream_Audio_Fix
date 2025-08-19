@@ -1,0 +1,109 @@
+/* === Toolbar-Container (scoped) === */
+#aao-toolbar {
+  position: fixed;
+  bottom: var(--aao-space-l);
+  right: var(--aao-space-l);
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  gap: var(--aao-space-m);
+  font-family: var(--aao-font);
+  animation: aao-fadeIn 180ms ease;
+}
+
+/* === Buttons === */
+.aao-btn {
+  padding: var(--aao-space-s) calc(var(--aao-space-s) + 2px);
+  border-radius: var(--aao-radius-sm);
+  border: var(--aao-border);
+  background: var(--aao-neutral-700);
+  color: #ffffff;
+  cursor: pointer;
+  font-size: var(--aao-text-s);
+  line-height: 1;
+  transition:
+    background-color var(--aao-transition-fast),
+    opacity var(--aao-transition-fast),
+    transform 60ms ease;
+  box-shadow: var(--aao-shadow-sm);
+}
+.aao-btn:hover {
+  background: var(--aao-neutral-600);
+}
+.aao-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.aao-btn--on {
+  background: var(--aao-primary);
+  color: var(--aao-text-inverse);
+}
+.aao-btn--on:hover {
+  background: var(--aao-primary-hover);
+}
+
+.aao-btn--ghost {
+  background: transparent;
+  border-color: var(--aao-neutral-700);
+  color: var(--aao-neutral-300);
+}
+.aao-btn--ghost:hover {
+  background: var(--aao-neutral-800);
+}
+
+/* === Picker Panel === */
+.aao-picker {
+  background: var(--aao-neutral-900);
+  border: var(--aao-border);
+  border-radius: var(--aao-radius-md);
+  padding: var(--aao-space-l);
+  color: var(--aao-neutral-100);
+  min-width: 260px;
+  max-width: 360px;
+  box-shadow: var(--aao-shadow-lg);
+}
+
+.aao-picker h3 {
+  margin: 0 0 var(--aao-space-s) 0;
+  font-size: var(--aao-text-m);
+  font-weight: 600;
+}
+
+/* Warnung/Hint */
+.aao-warning {
+  color: #ffb84d;
+  font-size: var(--aao-text-s);
+  margin: var(--aao-space-s) 0 var(--aao-space-m);
+}
+
+/* Liste der verfügbaren Fenster */
+.aao-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--aao-space-m) 0;
+  max-height: 300px;
+  overflow: auto;
+}
+
+.aao-list__item {
+  display: flex;
+  gap: var(--aao-space-m);
+  align-items: center;
+  margin-bottom: var(--aao-space-m);
+}
+
+.aao-thumb {
+  width: 64px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: var(--aao-radius-xs);
+  border: 1px solid var(--aao-neutral-800);
+}
+
+/* Actions */
+.aao-actions {
+  display: flex;
+  gap: var(--aao-space-m);
+  margin-top: var(--aao-space-m);
+}
